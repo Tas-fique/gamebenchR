@@ -1,0 +1,21 @@
+Package: gamebenchR
+Title: Tools for Visualizing PC Game Performance Benchmarks
+Version: 0.0.0.9000
+Authors@R: 
+    person("Tasfique", "Imam", 
+           email = "imamt@usf.edu", 
+           role = c("aut", "cre"))
+Description: 
+    An example package for LIS 4317 that works with a small dataset 
+    of PC game performance benchmarks. It includes the game_benchmarks 
+    dataset and helper functions to summarize and visualize frame rate 
+    (FPS) by GPU, game title, and resolution.
+License: CC0
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Depends: 
+    R (>= 3.5)
+LazyData: true
+Imports:
+    ggplot2
